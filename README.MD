@@ -48,12 +48,18 @@ I'm a **Full-Stack Android Developer** (Java & Kotlin)
 
 Selected from my pinned repositories:
 
-| Project                                                                  | Description                                                                        | Stack  |
-| ------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- | ------ |
-| **[KalaYar](https://github.com/AmirBahadorAmiri/KalaYar)**               | Simple accounting app for shops (حسابداری فروشگاه‌ها)                              | Kotlin |
-| **[TelegramDialog](https://github.com/AmirBahadorAmiri/TelegramDialog)** | Android UI library for creating Telegram-style dialogs with flexible configuration | Java   |
-| **[AppleNote](https://github.com/AmirBahadorAmiri/AppleNote)**           | Best practice for MVP architecture                                                 | Java   |
-| **[DEFINEit](https://github.com/AmirBahadorAmiri/DEFINEit)**             | Dictionary / word definition app                                                   | Java   |
+| Project                                                                  | Description                                                                         | Stack  |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- | ------ |
+| **[KalaYar](https://github.com/AmirBahadorAmiri/KalaYar)**               | Simple accounting app for shops (حسابداری فروشگاه‌ها).                              | Kotlin |
+| **[PassKey](https://github.com/AmirBahadorAmiri/PassKey)**               | A secure password generator.                                                        | Kotlin |
+| **[Qshare](https://github.com/AmirBahadorAmiri/QShare)**                 | A simple library for managing Android SharedPreferences.                            | Java   |
+| **[TelegramDialog](https://github.com/AmirBahadorAmiri/TelegramDialog)** | Android UI library for creating Telegram-style dialogs with flexible configuration. | Java   |
+| **[AppleNote](https://github.com/AmirBahadorAmiri/AppleNote)**           | A nostalgic digital notebook.                                                       | Java   |
+| **[DEFINEit](https://github.com/AmirBahadorAmiri/DEFINEit)**             | A translator powered by Google Translate.                                           | Java   |
+| **[LinkShorter](https://github.com/AmirBahadorAmiri/linkshorter)**       | A simple and fast URL shortener.                                                    | Php    |
+| **[Timo](https://github.com/AmirBahadorAmiri/Timo)**                     | A simple to-do and task manager for Chrome.                                         | Js     |
+| **[Rangarang](https://github.com/AmirBahadorAmiri/Rangarang)**           | A color management tool for UI/UX designers.                                        | Js     |
+| **[CodePoint](https://github.com/AmirBahadorAmiri/CodePoint)**           | A code snippet manager for developers.                                              | Js     |
 
 <br>
 
