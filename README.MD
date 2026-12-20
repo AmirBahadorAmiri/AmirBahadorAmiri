@@ -48,19 +48,22 @@ I'm a **Full-Stack Android Developer** (Java & Kotlin)
 
 Selected from my pinned repositories:
 
-| Project                                                                              | Description                                                                         | Stack  |
-| ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- | ------ |
-| **[KalaYar](https://github.com/AmirBahadorAmiri/KalaYar)**                           | Simple accounting app for shops (حسابداری فروشگاه‌ها).                              | Kotlin |
-| [**PassGuard**](https://github.com/AmirBahadorAmiri/PassGuard)                       | A secure password generator.                                                        | Kotlin |
-| **[Qshare](https://github.com/AmirBahadorAmiri/QShare)**                             | A simple library for managing Android SharedPreferences.                            | Java   |
-| **[TelegramDialog](https://github.com/AmirBahadorAmiri/TelegramDialog)**             | Android UI library for creating Telegram-style dialogs with flexible configuration. | Java   |
-| **[AppleNote](https://github.com/AmirBahadorAmiri/AppleNote)**                       | A nostalgic digital notebook.                                                       | Java   |
-| **[DEFINEit](https://github.com/AmirBahadorAmiri/DEFINEit)**                         | A translator powered by Google Translate.                                           | Java   |
-| **[LinkShorter](https://github.com/AmirBahadorAmiri/linkshorter)**                   | A simple and fast URL shortener.                                                    | Php    |
-| **[Timo](https://github.com/AmirBahadorAmiri/Timo)**                                 | A simple to-do and task manager for Chrome.                                         | Js     |
-| **[Rangarang](https://github.com/AmirBahadorAmiri/Rangarang)**                       | A color management tool for UI/UX designers.                                        | Js     |
-| **[CodePoint](https://github.com/AmirBahadorAmiri/CodePoint)**                       | A code snippet manager for developers.                                              | Js     |
-| **[AparatDownloadScript](https://github.com/AmirBahadorAmiri/AparatDownloadScript)** | A simple Aparat video and playlist downloader.                                      | HTML   |
+| Project                                                                              | Description                                                                          | Stack  |
+| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------ |
+| **[KalaYar](https://github.com/AmirBahadorAmiri/KalaYar)**                           | Simple accounting app for shops (حسابداری فروشگاه‌ها).                               | Kotlin |
+| [**PassGuard**](https://github.com/AmirBahadorAmiri/PassGuard)                       | A secure password generator.                                                         | Kotlin |
+| **[QuickMail](https://github.com/AmirBahadorAmiri/QuickMail)**                       | A lightweight Android library for sending emails via SMTP with a simple, fluent API. | Java   |
+| **[Qshare](https://github.com/AmirBahadorAmiri/QShare)**                             | A simple library for managing Android SharedPreferences.                             | Java   |
+| **[TelegramDialog](https://github.com/AmirBahadorAmiri/TelegramDialog)**             | Android UI library for creating Telegram-style dialogs with flexible configuration.  | Java   |
+| **[AppleNote](https://github.com/AmirBahadorAmiri/AppleNote)**                       | A nostalgic digital notebook.                                                        | Java   |
+| **[DEFINEit](https://github.com/AmirBahadorAmiri/DEFINEit)**                         | A translator powered by Google Translate.                                            | Java   |
+| **[LinkShorter](https://github.com/AmirBahadorAmiri/linkshorter)**                   | A simple and fast URL shortener.                                                     | PHP    |
+| **[CoffeShopMenu](https://github.com/AmirBahadorAmiri/CoffeShopMenu)**               | A lightweight, self-hosted café menu and live price board with an admin dashboard.   | PHP    |
+| **[Timo](https://github.com/AmirBahadorAmiri/Timo)**                                 | A simple to-do and task manager for Chrome.                                          | Js     |
+| **[Rangarang](https://github.com/AmirBahadorAmiri/Rangarang)**                       | A color management tool for UI/UX designers.                                         | Js     |
+| **[CodePoint](https://github.com/AmirBahadorAmiri/CodePoint)**                       | A code snippet manager for developers.                                               | Js     |
+| **[Snake1997](https://github.com/AmirBahadorAmiri/Snake1997)**                       | A classic Snake game inspired by retro gaming.                                       | Js     |
+| **[AparatDownloadScript](https://github.com/AmirBahadorAmiri/AparatDownloadScript)** | A simple Aparat video and playlist downloader.                                       | HTML   |
 
 <br>
 
